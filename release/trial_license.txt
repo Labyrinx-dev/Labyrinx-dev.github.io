@@ -1,10 +1,10 @@
 Free Enterprise Trial — All 6 Levels
-Expires: 31 October 2026
+Expires: 31 December 2026
 Tier: Enterprise
 
 Copy this key into Labyrinx Admin -> License Key Management:
 
-RnJlZSBFbnRlcnByaXNlIFRyaWFsfDE3OTM0MTY1Nzl8ZW50ZXJwcmlzZQ==.fad86703c2414f85
+TGFieXJpbnh8MTc5ODY5NzAwNXxlbnRlcnByaXNl.b9d6fca762c68c89
 
 This key unlocks:
 - Level 1: Docstring & Comment Removal
